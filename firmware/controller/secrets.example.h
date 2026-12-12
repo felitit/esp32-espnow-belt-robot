@@ -1,0 +1,4 @@
+#pragma once
+
+// Station MAC address of the robot ESP32
+#define ROBOT_MAC_ADDRESS {0x00, 0x00, 0x00, 0x00, 0x00, 0x00}
