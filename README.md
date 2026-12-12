@@ -65,7 +65,13 @@ Remote (each button connects the pin to GND, internal pull-ups are used):
 
 ### Setup
 
-1. Clone the repository.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/felitit/esp32-espnow-belt-robot.git
+   cd esp32-espnow-belt-robot
+   ```
+
 2. Find the station MAC address of the robot board, for example with `Serial.println(WiFi.macAddress());`.
 3. Create the secrets file for the remote and put that address in it:
 
